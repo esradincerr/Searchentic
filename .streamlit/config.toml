@@ -1,0 +1,31 @@
+[server]
+headless = true
+# Local-only by default; containers override with --server.address=0.0.0.0
+address = "localhost"
+# Serves ./static at /app/static (hero image of the Overview page)
+enableStaticServing = true
+
+[browser]
+# Privacy: do not send usage statistics
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+# Light by default: reads better on a projector. Users can switch in the app menu.
+base = "light"
+font = "sans-serif"
+baseRadius = "0.75rem"
+
+[theme.light]
+primaryColor = "#4338ca"
+backgroundColor = "#f7f8fc"
+secondaryBackgroundColor = "#eef0f7"
+textColor = "#0f172a"
+
+[theme.dark]
+primaryColor = "#818cf8"
+backgroundColor = "#0b1020"
+secondaryBackgroundColor = "#141a2e"
+textColor = "#e5e7f0"

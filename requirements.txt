@@ -1,0 +1,29 @@
+# Searchentic dependencies.
+# Lower bounds = versions the project was tested with (2026-11-25); upper bounds = next major.
+# Exact tested environment: requirements-lock.txt
+
+# Core Orchestration & LLM Providers
+langgraph>=1.2.0,<2
+langchain-core>=1.8.0,<2
+langchain-google-genai>=4.5.0,<5
+langchain-openai>=1.8.0,<2
+langchain-groq>=1.2.0,<2
+langchain-ollama>=1.2.0,<2
+
+# Validation & Configuration
+pydantic>=2.10.0,<3
+pydantic-settings>=2.7.0,<3
+python-dotenv>=1.0.1,<2
+
+# Search & Academic Retrieval
+tavily-python>=0.8.0,<1
+arxiv>=2.1.0,<5
+httpx>=0.28.0,<1
+
+# Persistence
+SQLAlchemy>=2.0.35,<3
+
+# UI, Visualization & Reporting
+streamlit>=1.67.0,<2
+plotly>=6.0.0,<8
+reportlab>=4.2.0,<6

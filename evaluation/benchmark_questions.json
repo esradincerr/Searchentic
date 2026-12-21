@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "description": "Searchentic benchmark: 12 research questions across 8 domains. expected_subtopics drive the automatic (lexical) topic-coverage metric; evaluation_criteria are a checklist for human (and optional LLM-judge) review.",
+  "questions": [
+    {
+      "question_id": "Q01",
+      "domain": "artificial_intelligence",
+      "question": "How do retrieval-augmented generation (RAG) systems reduce hallucinations in large language models, and what are their limitations?",
+      "expected_subtopics": [
+        "retrieval quality and relevance of retrieved documents",
+        "grounding generated answers in retrieved evidence and citations",
+        "measuring hallucination and factual accuracy",
+        "failure modes such as irrelevant retrieval and context window limits",
+        "comparison with fine-tuning"
+      ],
+      "evaluation_criteria": [
+        "Explains the basic RAG pipeline (retrieve relevant documents, then condition generation on them).",
+        "States that RAG can still hallucinate when retrieval is wrong, incomplete or ignored by the model.",
+        "Mentions at least one way hallucination or faithfulness is evaluated.",
+        "Contrasts RAG with fine-tuning or other mitigation approaches.",
+        "Supports claims with cited sources rather than unsupported generalizations."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q02",
+      "domain": "computer_engineering",
+      "question": "What are the trade-offs between chiplet-based and monolithic processor designs?",
+      "expected_subtopics": [
+        "manufacturing yield and cost",
+        "die-to-die interconnect bandwidth and latency",
+        "power efficiency",
+        "advanced packaging technologies",
+        "industry adoption and standards such as UCIe"
+      ],
+      "evaluation_criteria": [
+        "Explains why smaller chiplets can improve manufacturing yield compared with one large die.",
+        "Identifies die-to-die communication overhead (latency, bandwidth or energy) as a cost of chiplets.",
+        "Mentions advanced packaging (e.g., 2.5D interposers or 3D stacking).",
+        "Mentions interoperability or standardization efforts (e.g., UCIe).",
+        "Presents both advantages and disadvantages rather than a one-sided view."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q03",
+      "domain": "cybersecurity",
+      "question": "What are the main challenges in migrating to post-quantum cryptography?",
+      "expected_subtopics": [
+        "NIST post-quantum cryptography standards",
+        "performance, key sizes and signature sizes",
+        "hybrid classical and post-quantum schemes",
+        "crypto-agility and cryptographic inventory",
+        "harvest now, decrypt later threat"
+      ],
+      "evaluation_criteria": [
+        "Identifies the NIST post-quantum standards (e.g., ML-KEM / FIPS 203 for key establishment and ML-DSA / FIPS 204 for signatures).",
+        "Notes that larger keys or signatures affect protocols, bandwidth or constrained devices.",
+        "Explains hybrid deployment that combines classical and post-quantum algorithms.",
+        "Mentions the need for a cryptographic inventory or crypto-agility.",
+        "Explains the 'harvest now, decrypt later' risk for long-lived confidential data."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q04",
+      "domain": "cybersecurity",
+      "question": "How effective are machine learning methods for network intrusion detection in real-world deployments?",
+      "expected_subtopics": [
+        "benchmark datasets and their limitations",
+        "false positive rates and alert fatigue",
+        "adversarial evasion attacks",
+        "concept drift and changing network traffic",
+        "operational deployment and explainability"
+      ],
+      "evaluation_criteria": [
+        "Distinguishes accuracy reported on public benchmark datasets from performance in real networks.",
+        "Discusses false positives and their operational cost.",
+        "Mentions adversarial evasion or poisoning risks.",
+        "Mentions concept drift or the need for retraining.",
+        "Avoids presenting benchmark accuracy as proof of real-world effectiveness."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q05",
+      "domain": "renewable_energy",
+      "question": "What limits the large-scale deployment of grid-scale battery energy storage?",
+      "expected_subtopics": [
+        "capital cost and cost trends",
+        "lithium and critical mineral supply chains",
+        "alternative chemistries such as sodium-ion and flow batteries",
+        "safety and thermal runaway",
+        "market design, regulation and grid interconnection"
+      ],
+      "evaluation_criteria": [
+        "Discusses cost as a barrier and how costs have changed over time, citing sources.",
+        "Mentions supply-chain or critical-mineral constraints.",
+        "Compares lithium-ion with at least one alternative chemistry.",
+        "Mentions fire or thermal-runaway safety concerns.",
+        "Mentions non-technical barriers such as market rules, permitting or interconnection queues."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q06",
+      "domain": "renewable_energy",
+      "question": "How mature is green hydrogen production via water electrolysis for industrial decarbonization?",
+      "expected_subtopics": [
+        "electrolyzer technologies: alkaline, PEM and solid oxide",
+        "levelized cost of hydrogen production",
+        "renewable electricity supply and utilization",
+        "industrial end uses such as steel, ammonia and refining",
+        "storage, transport and infrastructure"
+      ],
+      "evaluation_criteria": [
+        "Names and compares at least two electrolyzer technologies (alkaline, PEM, solid oxide).",
+        "Explains that electricity cost and electrolyzer utilization strongly influence hydrogen cost.",
+        "Identifies industrial applications where hydrogen is considered hard to replace.",
+        "Mentions storage or transport challenges.",
+        "Distinguishes demonstrated deployments from projections or announced projects."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q07",
+      "domain": "robotics",
+      "question": "What are the current approaches and limitations of learning-based robotic grasping?",
+      "expected_subtopics": [
+        "reinforcement learning and imitation learning for grasping",
+        "sim-to-real transfer",
+        "tactile and visual sensing",
+        "generalization to novel objects",
+        "benchmarks and evaluation of grasp success"
+      ],
+      "evaluation_criteria": [
+        "Describes at least two learning paradigms (e.g., reinforcement learning, imitation learning, supervised grasp prediction).",
+        "Explains the sim-to-real gap and at least one mitigation (e.g., domain randomization).",
+        "Discusses the role of tactile and/or visual sensing.",
+        "Mentions difficulty generalizing to unseen objects or cluttered scenes.",
+        "Notes that reported grasp success rates depend on the benchmark setup."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q08",
+      "domain": "autonomous_systems",
+      "question": "How are autonomous vehicles validated for safety, and what challenges remain open?",
+      "expected_subtopics": [
+        "simulation-based testing and scenario generation",
+        "edge cases and scenario coverage",
+        "safety standards such as ISO 26262, ISO 21448 SOTIF and UL 4600",
+        "real-world testing metrics such as disengagements",
+        "regulation and certification"
+      ],
+      "evaluation_criteria": [
+        "Explains why real-world mileage alone is insufficient to demonstrate safety.",
+        "Describes simulation or scenario-based testing.",
+        "Names relevant safety standards (e.g., ISO 26262, ISO 21448 / SOTIF, UL 4600).",
+        "Discusses limitations of metrics such as disengagement reports.",
+        "Mentions regulatory or certification challenges."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q09",
+      "domain": "autonomous_systems",
+      "question": "What techniques enable drone navigation in GPS-denied environments?",
+      "expected_subtopics": [
+        "visual-inertial odometry",
+        "simultaneous localization and mapping (SLAM)",
+        "sensor fusion with lidar, radar or ultra-wideband",
+        "onboard computation and power constraints",
+        "robustness to lighting, texture and dynamic environments"
+      ],
+      "evaluation_criteria": [
+        "Explains visual-inertial odometry or another dead-reckoning approach.",
+        "Explains SLAM and its role in localization.",
+        "Mentions fusion of multiple sensors.",
+        "Discusses computational or energy limits of small drones.",
+        "Mentions failure conditions such as low light, low texture or drift."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q10",
+      "domain": "healthcare_technology",
+      "question": "How accurate are AI systems for medical image diagnosis compared with clinicians?",
+      "expected_subtopics": [
+        "diagnostic accuracy studies comparing AI and clinicians",
+        "dataset bias and external validation",
+        "regulatory approval of AI medical devices",
+        "clinical workflow integration and human-AI collaboration",
+        "explainability and trust"
+      ],
+      "evaluation_criteria": [
+        "Distinguishes retrospective test-set studies from prospective clinical evaluations.",
+        "Discusses generalization problems across hospitals, devices or populations.",
+        "Mentions regulatory clearance or approval processes for AI devices.",
+        "Discusses AI as decision support versus replacement of clinicians.",
+        "Avoids claiming that AI is generally better than clinicians without qualification."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q11",
+      "domain": "healthcare_technology",
+      "question": "What evidence exists on the effectiveness of consumer wearables for detecting atrial fibrillation?",
+      "expected_subtopics": [
+        "photoplethysmography and single-lead ECG sensing",
+        "sensitivity, specificity and positive predictive value",
+        "false positives and unnecessary follow-up",
+        "large clinical validation studies",
+        "population screening and clinical guidelines"
+      ],
+      "evaluation_criteria": [
+        "Distinguishes PPG-based irregular-rhythm notifications from ECG-based recordings.",
+        "Reports diagnostic performance measures (sensitivity, specificity or positive predictive value) with sources.",
+        "Mentions at least one large validation study (e.g., the Apple Heart Study).",
+        "Discusses false positives or overdiagnosis.",
+        "Notes uncertainty about the benefit of screening asymptomatic populations."
+      ],
+      "requires_academic_sources": true
+    },
+    {
+      "question_id": "Q12",
+      "domain": "software_engineering",
+      "question": "What is the impact of AI coding assistants on developer productivity and code quality?",
+      "expected_subtopics": [
+        "controlled experiments on task completion time",
+        "code quality and security vulnerabilities in generated code",
+        "developer experience and satisfaction surveys",
+        "effects on learning and skill development",
+        "measurement methodology and limitations"
+      ],
+      "evaluation_criteria": [
+        "Distinguishes controlled experiments from self-reported surveys.",
+        "Discusses risks of insecure or incorrect generated code.",
+        "Mentions that effects vary by task type or developer experience.",
+        "Discusses how productivity is measured and the limits of those measures.",
+        "Presents both positive and negative findings."
+      ],
+      "requires_academic_sources": true
+    }
+  ]
+}
